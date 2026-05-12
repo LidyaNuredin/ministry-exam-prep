@@ -1,7 +1,7 @@
 export interface Question {
   id: number;
-  questionText: string;
+  text: string;
   options: string[];
-  correctAnswer: string;
+  answer: string;
   explanation?: string; // The "?" means this is optional
 }
